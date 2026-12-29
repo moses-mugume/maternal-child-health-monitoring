@@ -1,0 +1,41 @@
+
+# Windows files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary and editor files
+*.tmp
+*.temp
+*.log
+.vscode/
+.idea/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# PostgreSQL backups
+*.backup
+*.dump
+*.bak
+
+# Power BI temporary and recovery files
+*.pbix.autorecover
+~$*.pbix
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+*credentials*
+*password*
+*secret*
+
+# Private or identifiable health data
+raw_data/
+private_data/
+confidential_data/
