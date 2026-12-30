@@ -39,3 +39,6 @@ env/
 raw_data/
 private_data/
 confidential_data/
+
+# Excel temporary lock files
+~$*.xlsx
